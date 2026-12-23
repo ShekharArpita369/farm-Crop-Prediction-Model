@@ -1,0 +1,9 @@
+# Tested with Python 3.12.3
+numpy==2.5.4
+pandas==3.0.6
+scikit-learn==1.9.1
+matplotlib==3.11.2
+joblib==1.6.0
+requests==2.34.2
+gradio==6.34.0
+ipykernel==7.4.0
